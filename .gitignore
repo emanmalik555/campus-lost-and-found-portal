@@ -1,0 +1,12 @@
+# Private database configuration
+db.php
+.env
+
+# Uploaded user images
+/uploads/*
+!/uploads/.gitkeep
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
